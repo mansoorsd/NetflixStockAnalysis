@@ -1,0 +1,16 @@
+[project]
+name = "netflixstockanalysis"
+version = "0.1.0"
+description = "Exploratory analysis and baseline regression modeling for Netflix stock data in a Jupyter notebook."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "kagglehub",
+    "matplotlib",
+    "notebook",
+    "numpy",
+    "pandas",
+    "plotly",
+    "scikit-learn",
+    "seaborn",
+]
